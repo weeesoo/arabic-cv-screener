@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Generated reports and parsed CV text
+out/
+*.db
+
+# Candidate data must never be committed
+data/cvs/
+data/private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+.DS_Store
+.idea/
+.vscode/
